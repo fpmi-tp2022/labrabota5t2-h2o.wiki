@@ -8,7 +8,8 @@ transported goods, the amount of money earned (*);
 - for the driver who has completed the least number of trips - all information
 and the amount of money received;
 - for the car with the highest total mileage – all information(*);
-3. Provide updates using the Insert, Update, Delete operators
+2. Provide updates using the Insert, Update, Delete operators
 information in these tables.
-4. Every function must work correctly and return valid data.
+3. Every function must work correctly and return valid data.
 ### Use Case diagrams
+![Use Case Diagram](https://prnt.sc/efn3y1UXDysI)

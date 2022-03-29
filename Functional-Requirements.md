@@ -12,4 +12,4 @@ and the amount of money received;
 information in these tables.
 3. Every function must work correctly and return valid data.
 ### Use Case diagrams
-![Use Case Diagram](https://prnt.sc/efn3y1UXDysI)
+[Use Case Diagram](https://prnt.sc/efn3y1UXDysI)

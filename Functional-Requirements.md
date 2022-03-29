@@ -13,4 +13,5 @@ information in these tables.
 3. Every function must work correctly and return valid data.
 ### Use Case diagrams
 [Use Case Diagram](https://prnt.sc/efn3y1UXDysI)
-[Class Diagrma](https://prnt.sc/JqGguYr-G2ig)
+
+[Class Diagram](https://prnt.sc/JqGguYr-G2ig)
